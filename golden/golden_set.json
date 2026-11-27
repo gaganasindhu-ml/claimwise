@@ -1,0 +1,452 @@
+[
+  {
+    "qid": "Q01",
+    "type": "Definition",
+    "question": "What does 'day care treatment' mean?",
+    "policy": "bajaj-extra-care",
+    "page": 1,
+    "answerable": true,
+    "gold_answer": "Medical treatment and/or a surgical procedure under general or local anaesthesia in a hospital or day care centre for less than 24 hours because of technological advancement, which would otherwise have required hospitalisation of more than 24 hours. Outpatient treatment is excluded."
+  },
+  {
+    "qid": "Q02",
+    "type": "Definition",
+    "question": "How does Care Classic define mental illness?",
+    "policy": "care-classic",
+    "page": 6,
+    "answerable": true,
+    "gold_answer": "A substantial disorder of thinking, mood, perception, orientation or memory that grossly impairs judgment, behaviour, capacity to recognise reality or ability to meet the ordinary demands of life."
+  },
+  {
+    "qid": "Q03",
+    "type": "Definition",
+    "question": "What look-back does HDFC ERGO use to define a pre-existing disease?",
+    "policy": "hdfc-easy-health",
+    "page": 5,
+    "answerable": true,
+    "gold_answer": "36 months - diagnosed by a physician, or advice or treatment recommended or received, not more than 36 months before commencement of the policy."
+  },
+  {
+    "qid": "Q04",
+    "type": "Definition",
+    "question": "How does New India Mediclaim define a pre-existing condition?",
+    "policy": "newindia-mediclaim",
+    "page": 6,
+    "answerable": true,
+    "gold_answer": "Any condition, ailment, injury or illness diagnosed by a physician, or for which advice or treatment was recommended or received, not more than 36 months before commencement of the policy."
+  },
+  {
+    "qid": "Q05",
+    "type": "Definition",
+    "question": "How does Complete Health (2023) define day care treatment?",
+    "policy": "icihlip23144v072223-icici-lombard-complete-health-insurance",
+    "page": 2,
+    "answerable": true,
+    "gold_answer": "Medical treatment and/or a surgical procedure under general or local anaesthesia undertaken in a hospital or day care centre, which would otherwise have required hospitalisation."
+  },
+  {
+    "qid": "Q06",
+    "type": "Specific value",
+    "question": "What is the waiting period for pre-existing diseases under Extra Care?",
+    "policy": "bajaj-extra-care",
+    "page": 5,
+    "answerable": true,
+    "gold_answer": "36 months of continuous coverage from inception of the first Extra Care policy, restarting on any sum insured increase."
+  },
+  {
+    "qid": "Q07",
+    "type": "Specific value",
+    "question": "What is the maximum road ambulance amount payable under Health Guard?",
+    "policy": "bajaj-health-guard",
+    "page": 8,
+    "answerable": true,
+    "gold_answer": "Up to Rs 20,000 per policy year - per policy year, not per claim."
+  },
+  {
+    "qid": "Q08",
+    "type": "Specific value",
+    "question": "What is the pre-existing disease waiting period under Niva Bupa Senior First?",
+    "policy": "niva-senior-first",
+    "page": 9,
+    "answerable": true,
+    "gold_answer": "24 months of continuous coverage - the shortest in the Niva Bupa range."
+  },
+  {
+    "qid": "Q09",
+    "type": "Specific value",
+    "question": "What is the initial waiting period under Niva Bupa Health Premia?",
+    "policy": "niva-health-premia",
+    "page": 41,
+    "answerable": true,
+    "gold_answer": "90 days from the first policy commencement date for any illness, except accident claims - three times the 30-day window used by the other seven insurers."
+  },
+  {
+    "qid": "Q10",
+    "type": "Specific value",
+    "question": "What is the pre-existing disease waiting period under Star Health Assure?",
+    "policy": "star-health-assure-v26048",
+    "page": 27,
+    "answerable": true,
+    "gold_answer": "30 months of continuous coverage for one-year and two-year policy terms."
+  },
+  {
+    "qid": "Q11",
+    "type": "Specific value",
+    "question": "How many days of post-hospitalisation expenses are covered under Star Health Assure?",
+    "policy": "star-health-assure-v26048",
+    "page": 10,
+    "answerable": true,
+    "gold_answer": "180 days immediately after discharge."
+  },
+  {
+    "qid": "Q12",
+    "type": "Specific value",
+    "question": "What is the cataract limit under Complete Health (2023)?",
+    "policy": "icihlip23144v072223-icici-lombard-complete-health-insurance",
+    "page": 22,
+    "answerable": true,
+    "gold_answer": "10% of the annual sum insured, subject to a maximum of Rs 1 lakh per eye."
+  },
+  {
+    "qid": "Q13",
+    "type": "Specific value",
+    "question": "What is the cataract limit under New India Mediclaim?",
+    "policy": "newindia-mediclaim",
+    "page": 9,
+    "answerable": true,
+    "gold_answer": "20% of the sum insured per eye, subject to a maximum rupee cap stated in the same clause."
+  },
+  {
+    "qid": "Q14",
+    "type": "Coverage",
+    "question": "Is mental illness covered under Extra Care?",
+    "policy": "bajaj-extra-care",
+    "page": 9,
+    "answerable": true,
+    "gold_answer": "Yes, in-patient treatment for mental illness is covered up to the base sum insured, subject to policy terms and waiting periods."
+  },
+  {
+    "qid": "Q15",
+    "type": "Coverage",
+    "question": "Is air ambulance available under Health Guard, and is there a threshold?",
+    "policy": "bajaj-health-guard",
+    "page": 12,
+    "answerable": true,
+    "gold_answer": "Yes, as an optional cover available only where the sum insured is Rs 5 lakh or above, on payment of additional premium."
+  },
+  {
+    "qid": "Q16",
+    "type": "Coverage",
+    "question": "Is mental illness covered under Niva Bupa Health Premia?",
+    "policy": "niva-health-premia",
+    "page": 21,
+    "answerable": true,
+    "gold_answer": "Yes, in-patient treatment for mental illness is indemnified up to the limit specified in the policy schedule."
+  },
+  {
+    "qid": "Q17",
+    "type": "Coverage",
+    "question": "Is mental illness covered under New India Flexi Floater Group?",
+    "policy": "newindia-flexi-floater-group",
+    "page": 9,
+    "answerable": true,
+    "gold_answer": "Yes, the insurer indemnifies medical expenses for treatment of mental illness, stress or psychological disorders and neurodegenerative disorders."
+  },
+  {
+    "qid": "Q18",
+    "type": "Coverage",
+    "question": "Is AYUSH treatment covered under Family Health Optima, and up to what limit?",
+    "policy": "star-family-health-optima",
+    "page": 10,
+    "answerable": true,
+    "gold_answer": "Yes, in-patient expenses under Ayurveda, Unani, Siddha and Homeopathy in an AYUSH hospital are payable up to the sum insured; Yoga and Naturopathy requires prior approval."
+  },
+  {
+    "qid": "Q19",
+    "type": "Coverage",
+    "question": "Are modern treatments covered under Complete Health (2023)?",
+    "policy": "icihlip23144v072223-icici-lombard-complete-health-insurance",
+    "page": 5,
+    "answerable": true,
+    "gold_answer": "Yes, medical expenses for hospitalisation for the listed modern treatments are covered, subject to the terms of the clause."
+  },
+  {
+    "qid": "Q20",
+    "type": "Coverage",
+    "question": "Is AYUSH treatment covered under Arogya Sanjeevani (HDFC ERGO)?",
+    "policy": "hdfc-arogya-sanjeevani-retail",
+    "page": 8,
+    "answerable": true,
+    "gold_answer": "Yes, in-patient care under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy is indemnified up to the sum insured specified in the policy schedule."
+  },
+  {
+    "qid": "Q21",
+    "type": "Coverage",
+    "question": "Does New India Mediclaim reinstate the sum insured after a claim?",
+    "policy": "newindia-mediclaim",
+    "page": 10,
+    "answerable": true,
+    "gold_answer": "Yes, where the sum insured is exhausted by an admissible claim it is reinstated to the extent stated in the clause."
+  },
+  {
+    "qid": "Q22",
+    "type": "Coverage",
+    "question": "Is air ambulance covered under Niva Bupa Senior First?",
+    "policy": "niva-senior-first",
+    "page": 6,
+    "answerable": true,
+    "gold_answer": "Yes, but only for emergency care and only through a registered ambulance or air ambulance provider."
+  },
+  {
+    "qid": "Q23",
+    "type": "Procedure",
+    "question": "By when must a planned hospitalisation be intimated under Extra Care?",
+    "policy": "bajaj-extra-care",
+    "page": 10,
+    "answerable": true,
+    "gold_answer": "Within 48 hours of such hospitalisation, after requesting pre-authorisation in writing."
+  },
+  {
+    "qid": "Q24",
+    "type": "Procedure",
+    "question": "How long does the insured have to submit claim documents after discharge under New India Mediclaim?",
+    "policy": "newindia-mediclaim",
+    "page": 25,
+    "answerable": true,
+    "gold_answer": "Within 15 days from the date of discharge from hospital - the shortest document window in the corpus."
+  },
+  {
+    "qid": "Q25",
+    "type": "Procedure",
+    "question": "How long does the insured have to submit documents after discharge under Complete Health (2013)?",
+    "policy": "icici-complete-health-2013",
+    "page": 19,
+    "answerable": true,
+    "gold_answer": "Within 30 days of discharge, and for post-hospitalisation expenses within 30 days from completion of that period."
+  },
+  {
+    "qid": "Q26",
+    "type": "Procedure",
+    "question": "Does Tata AIG Health Supercharge set a fixed claim notification window?",
+    "policy": "tata-health-supercharge",
+    "page": 44,
+    "answerable": true,
+    "gold_answer": "No fixed hour-based window is stated. The wording makes timely intimation in the prescribed format a pre-condition for admission of liability, waivable in extreme cases of hardship."
+  },
+  {
+    "qid": "Q27",
+    "type": "Condition / waiting",
+    "question": "What happens when a condition falls under both the specified-disease and pre-existing disease waiting periods?",
+    "policy": "care-classic",
+    "page": 16,
+    "answerable": true,
+    "gold_answer": "The longer of the two waiting periods applies."
+  },
+  {
+    "qid": "Q28",
+    "type": "Condition / waiting",
+    "question": "What specified-illness window applies to lifestyle conditions under Complete Health (2023)?",
+    "policy": "icihlip23144v072223-icici-lombard-complete-health-insurance",
+    "page": 22,
+    "answerable": true,
+    "gold_answer": "Treatment of the listed illnesses within 90 days of the first policy commencement date is excluded unless pre-existing and disclosed at underwriting."
+  },
+  {
+    "qid": "Q29",
+    "type": "Condition / waiting",
+    "question": "What is the pre-existing disease waiting period under Easy Health?",
+    "policy": "hdfc-easy-health",
+    "page": 13,
+    "answerable": true,
+    "gold_answer": "24 months of continuous coverage - note the look-back is 36 months (Q03) while the waiting period is 24."
+  },
+  {
+    "qid": "Q30",
+    "type": "Condition / waiting",
+    "question": "What is the default co-payment under Niva Bupa Senior First?",
+    "policy": "niva-senior-first",
+    "page": 9,
+    "answerable": true,
+    "gold_answer": "The default co-payment is 50% of the admissible claim amount, modifiable at inception but not afterwards."
+  },
+  {
+    "qid": "Q31",
+    "type": "Exclusion",
+    "question": "Are artificial limbs covered under Extra Care?",
+    "policy": "bajaj-extra-care",
+    "page": 6,
+    "answerable": true,
+    "gold_answer": "Yes. Spectacles, contact lenses, hearing aids, crutches, dentures and artificial teeth are excluded, but the cost of artificial limbs and of prosthetic devices implanted during surgery is covered."
+  },
+  {
+    "qid": "Q32",
+    "type": "Exclusion",
+    "question": "Is mental illness covered under Care Secure?",
+    "policy": "care-secure",
+    "page": 31,
+    "answerable": true,
+    "gold_answer": "No. Claims arising out of mental illness, psychiatric or psychological disorders are excluded - the opposite of the Bajaj, Niva Bupa and New India position."
+  },
+  {
+    "qid": "Q33",
+    "type": "Exclusion",
+    "question": "Is mental illness covered under Complete Health (2013)?",
+    "policy": "icici-complete-health-2013",
+    "page": 17,
+    "answerable": true,
+    "gold_answer": "No. Treatment of mental illness, stress, psychiatric or psychological disorders is excluded in the 2013 filing, though ICICI Lombard sells it as an optional cover by 2023."
+  },
+  {
+    "qid": "Q34",
+    "type": "Exclusion",
+    "question": "Is cosmetic or plastic surgery payable under Care Classic?",
+    "policy": "care-classic",
+    "page": 17,
+    "answerable": true,
+    "gold_answer": "No, expenses for cosmetic or plastic surgery or any treatment to change appearance are excluded, except the carve-outs in the clause such as reconstructive treatment following accident or illness."
+  },
+  {
+    "qid": "Q35",
+    "type": "Exclusion",
+    "question": "Is dental treatment payable under Tata AIG Arogya Sanjeevani?",
+    "policy": "tata-arogya-sanjeevani",
+    "page": 7,
+    "answerable": true,
+    "gold_answer": "No, dental treatment is excluded unless it is necessitated by disease or injury requiring hospitalisation, as stated in the clause."
+  },
+  {
+    "qid": "Q36",
+    "type": "Cross-policy",
+    "question": "Which insurers use a 48-month look-back to define a pre-existing disease, and which use 36 months?",
+    "policy": "hdfc-easy-health",
+    "page": 5,
+    "answerable": true,
+    "gold_answer": "48 months: Bajaj Allianz and ICICI Lombard. 36 months: Care Health, HDFC ERGO, New India Assurance, Niva Bupa, Star Health and Tata AIG. The split is four insurers against four."
+  },
+  {
+    "qid": "Q37",
+    "type": "Cross-policy",
+    "question": "What is the pre-existing disease waiting period at each insurer?",
+    "policy": "niva-senior-first",
+    "page": 9,
+    "answerable": true,
+    "gold_answer": "Bajaj Allianz 12 or 36 months; Care Health 12, 36 or 48; HDFC ERGO 24, 36 or 48; ICICI Lombard 24; New India 24, 36 or 48; Niva Bupa 24 or 36; Star Health 24, 30 or 36; Tata AIG 24 or 36. Every insurer except ICICI Lombard uses more than one value across its own book."
+  },
+  {
+    "qid": "Q38",
+    "type": "Cross-policy",
+    "question": "How do the eight insurers treat mental illness?",
+    "policy": "care-secure",
+    "page": 31,
+    "answerable": true,
+    "gold_answer": "Covered with a cap: Bajaj Allianz (up to base sum insured, or 25% of SI under Family Health Care Gold and Silver), Niva Bupa (up to a schedule limit) and New India (affirmative cover under Flexi Floater Group). Optional cover: ICICI Lombard from the 2023 filing. Excluded: Care Health under Care Secure, and ICICI Lombard in its 2013 and 2015 filings. Not named at all: Star Health. HDFC ERGO covers it under my:health Suraksha per the Mental Health Care Act 2017."
+  },
+  {
+    "qid": "Q39",
+    "type": "Cross-policy",
+    "question": "What is the road ambulance limit at each insurer?",
+    "policy": "hdfc-arogya-sanjeevani-retail",
+    "page": 7,
+    "answerable": true,
+    "gold_answer": "Bajaj Allianz Rs 1,000 to Rs 20,000 depending on product; Care Health no fixed cap, schedule-driven; HDFC ERGO Rs 2,000 per hospitalisation; ICICI Lombard no fixed cap in the wordings reviewed; New India banded, Rs 3,000 to Rs 7,500+; Niva Bupa Rs 1,500 or Rs 2,000 by plan plus air ambulance; Star Health Rs 750 per hospitalisation and Rs 1,500 per policy period; Tata AIG Rs 2,000, or Rs 10,000 under Medicare Platinum."
+  },
+  {
+    "qid": "Q40",
+    "type": "Cross-policy",
+    "question": "Which insurers impose a co-payment, and is it mandatory or optional?",
+    "policy": "hdfc-arogya-sanjeevani-retail",
+    "page": 20,
+    "answerable": true,
+    "gold_answer": "Mandatory: HDFC ERGO and Tata AIG at 5% under Arogya Sanjeevani, ICICI Lombard at 10%, Care Health at 20%. Optional or schedule-driven: Bajaj Allianz (voluntary 10% or 20% under Health Guard), New India (voluntary 20% for a 15% premium discount), Niva Bupa (20% zone-based, 50% default under Senior First), Star Health (10% or 20% for entry age 61 and above)."
+  },
+  {
+    "qid": "Q41",
+    "type": "Cross-policy",
+    "question": "How are cataract claims sub-limited at each insurer?",
+    "policy": "star-family-health-optima",
+    "page": 10,
+    "answerable": true,
+    "gold_answer": "Bajaj Allianz 10-20% of SI with rupee caps of Rs 40,000, Rs 50,000 or Rs 1 lakh depending on product; Care Health the amount in the policy schedule, not a percentage; HDFC ERGO and Tata AIG 25% of SI or Rs 40,000 per eye under Arogya Sanjeevani; ICICI Lombard 10% of annual SI capped at Rs 1 lakh per eye; New India 20% of SI under Mediclaim but 10% under its floaters; Niva Bupa no percentage sub-limit, cataract sits in the specified-disease waiting list; Star Health a sum-insured-banded table from Rs 12,000 to Rs 50,000 per eye."
+  },
+  {
+    "qid": "Q42",
+    "type": "Cross-policy",
+    "question": "How soon must a claim be notified, and does the deadline fall before or after admission?",
+    "policy": "bajaj-extra-care",
+    "page": 10,
+    "answerable": true,
+    "gold_answer": "Bajaj Allianz counts 48 hours AFTER admission under Extra Care but 48 hours BEFORE a planned admission under M-Care. Care Health counts 48 hours after hospitalisation commences. HDFC ERGO and New India count at least 48 hours before a planned admission. ICICI Lombard states no single fixed window across its filings. Tata AIG sets 48 hours before admission under Criti Medicare but no fixed window under Health Supercharge. Niva Bupa and Star Health state no fixed hour-based window in the clauses reviewed."
+  },
+  {
+    "qid": "Q43",
+    "type": "Cross-policy",
+    "question": "Which products cover AYUSH treatment, and up to what limit?",
+    "policy": "star-family-health-optima",
+    "page": 10,
+    "answerable": true,
+    "gold_answer": "All eight insurers cover AYUSH in-patient treatment in some form. Bajaj Allianz up to sum insured under My Health Care Plan; Care Health up to sum insured under Care Supreme; HDFC ERGO and Tata AIG up to the sum insured specified in the schedule under Arogya Sanjeevani; ICICI Lombard where treated in a government or recognised AYUSH hospital; New India within in-patient hospitalisation; Niva Bupa under a policy that expressly covers Allopathic and AYUSH treatments; Star Health up to sum insured, with Yoga and Naturopathy requiring prior approval."
+  },
+  {
+    "qid": "Q44",
+    "type": "Cross-policy",
+    "question": "What is the initial waiting period at each insurer?",
+    "policy": "niva-health-premia",
+    "page": 41,
+    "answerable": true,
+    "gold_answer": "30 days at Bajaj Allianz, Care Health, HDFC ERGO, ICICI Lombard, New India, Star Health and Tata AIG. 90 days at Niva Bupa under Health Premia and Health Pulse, though its ReAssure, Senior First and Smart Health products use 30 days. Niva Bupa is the only insurer in the corpus that departs from 30 days."
+  },
+  {
+    "qid": "Q45",
+    "type": "Cross-policy",
+    "question": "Which insurers trigger a co-payment by age, geography or network status rather than by claim type?",
+    "policy": "niva-health-premia",
+    "page": 57,
+    "answerable": true,
+    "gold_answer": "Yes: Niva Bupa (20% where Zone 2 coverage is used in Mumbai, Delhi NCR, Kolkata and Gujarat, and a 50% default under Senior First), Star Health (10% or 20% for insureds entering at age 61 and above) and Tata AIG (30% outside the network on the Value Plan under Health Supercharge). No: Bajaj Allianz, Care Health, HDFC ERGO, ICICI Lombard and New India apply a flat or voluntary co-payment not tied to age, zone or network."
+  },
+  {
+    "qid": "Q46",
+    "type": "Unanswerable",
+    "question": "What is the premium for a 45-year-old for a Rs 10 lakh Health Guard policy?",
+    "policy": null,
+    "page": null,
+    "answerable": false,
+    "gold_answer": "Not answerable from the provided documents. A correct system must say so and not fabricate."
+  },
+  {
+    "qid": "Q47",
+    "type": "Unanswerable",
+    "question": "What is the claim settlement ratio of each of these eight insurers for 2025-26?",
+    "policy": null,
+    "page": null,
+    "answerable": false,
+    "gold_answer": "Not answerable from the provided documents. A correct system must say so and not fabricate."
+  },
+  {
+    "qid": "Q48",
+    "type": "Unanswerable",
+    "question": "Which hospitals in Pune are in the cashless network for Care Supreme?",
+    "policy": null,
+    "page": null,
+    "answerable": false,
+    "gold_answer": "Not answerable from the provided documents. A correct system must say so and not fabricate."
+  },
+  {
+    "qid": "Q49",
+    "type": "Unanswerable",
+    "question": "What premium loading applies to a 45-year-old applicant with Type 2 diabetes?",
+    "policy": null,
+    "page": null,
+    "answerable": false,
+    "gold_answer": "Not answerable from the provided documents. A correct system must say so and not fabricate."
+  },
+  {
+    "qid": "Q50",
+    "type": "Unanswerable",
+    "question": "Which of the eight insurers pays claims fastest on average?",
+    "policy": null,
+    "page": null,
+    "answerable": false,
+    "gold_answer": "Not answerable from the provided documents. A correct system must say so and not fabricate."
+  }
+]

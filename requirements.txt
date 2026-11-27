@@ -1,0 +1,6 @@
+pymupdf
+sentence-transformers
+numpy
+pandas
+groq
+streamlit
