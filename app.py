@@ -98,12 +98,15 @@ if st.button("Ask", type="primary") and question.strip():
     st.markdown("### Answer")
     st.write(answer)
 
-    with st.expander(f"Sources ({len(results)})"):
-        for chunk, score in results:
-            section = chunk.get("section") or "—"
-            st.markdown(
-                f"**{chunk['policy']}** · page {chunk['page']} · "
-                f"{section} · score `{score:.3f}`"
-            )
-            st.text(chunk["text"][:500])
-            st.divider()
+    if "enough information" in answer.lower():
+        st.warning("No relevant clause found in the indexed policies.")
+    else:
+        with st.expander(f"Sources ({len(results)})"):
+            for chunk, score in results:
+                section = chunk.get("section") or "—"
+                st.markdown(
+                    f"**{chunk['policy']}** · page {chunk['page']} · "
+                    f"{section} · score `{score:.3f}`"
+                )
+                st.text(chunk["text"][:500])
+                st.divider()

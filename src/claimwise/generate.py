@@ -12,7 +12,11 @@ Answer the user's question using ONLY the context provided.
 If the context does not contain the answer, say exactly:
 "I don't have enough information in the provided policies to answer that."
 
-Always cite the source after each claim using the format [policy, page N].
+Always cite the source after each claim using the format [<policy-name>, page N].
+Replace <policy-name> with the exact policy name from the context label.
+Never write the literal word "policy".
+Example: [niva-health-premia, page 41]
+
 Never use knowledge from outside the context."""
 
 
